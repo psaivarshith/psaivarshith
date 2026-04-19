@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Sai Varshith Reddy 👋
 
-<!--
-**psaivarshith/psaivarshith** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+2nd year ECE student at MCET Hyderabad.
+I build things with code and circuits.
 
-Here are some ideas to get you started:
+## What I'm working on
+- Web apps with AI integration
+- IoT systems using ESP32
+- Getting my first paid internship
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+HTML | CSS | JavaScript | Python (basic)
+ESP32 | Arduino | Sensors
+GitHub | VS Code | Blynk IoT | Wokwi
+
+## Projects
+- Career Compass AI — AI chatbot for career guidance
+- EcoSense — Smart campus resource monitoring system
+- Verito Central Locking — Wireless car lock system using ESP32
+
+## Currently learning
+React.js | REST APIs | Node.js
+
+## Open to
+Internships | Freelance web projects | Collaborations
+
+📧 varshithreddy.dev@gmail.com
