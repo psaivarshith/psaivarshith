@@ -1,6 +1,6 @@
 # Hi, I'm Sai Varshith Reddy 👋
 
-2nd year ECE student at MCET Hyderabad.
+3rd year ECE student at MCET Hyderabad.
 I build things with code and circuits.
 
 ## What I'm working on
@@ -9,7 +9,7 @@ I build things with code and circuits.
 - Getting my first paid internship
 
 ## Skills
-HTML | CSS | JavaScript | Python (basic)
+| Python (basic)
 ESP32 | Arduino | Sensors
 GitHub | VS Code | Blynk IoT | Wokwi
 
