@@ -1,27 +1,38 @@
-# Hi, I'm Sai Varshith Reddy 👋
+Hi, I'm Sai Varshith Reddy 👋
 
-3rd year ECE student at MCET Hyderabad.
-I build things with code and circuits.
+3rd-year Electronics & Communication Engineering (ECE) student at Methodist College of Engineering & Technology, Hyderabad.
 
-## What I'm working on
-- Web apps with AI integration
-- IoT systems using ESP32
-- Getting my first paid internship
+I enjoy building practical projects with electronics, embedded systems, IoT, sensors, and microcontrollers.
 
-## Skills
-| Python (basic)
-ESP32 | Arduino | Sensors
-GitHub | VS Code | Blynk IoT | Wokwi
+### What I work with
 
-## Projects
-- Career Compass AI — AI chatbot for career guidance
-- EcoSense — Smart campus resource monitoring system
-- Verito Central Locking — Wireless car lock system using ESP32
+* ESP32 & ESP8266 / NodeMCU
+* Arduino
+* Sensors & actuators
+* OLED / TFT displays
+* Relays & motor interfacing
+* Basic C & Python
+* Blynk IoT
+* Wokwi
+* VS Code
 
-## Currently learning
-React.js | REST APIs | Node.js
+### Projects
 
-## Open to
-Internships | Freelance web projects | Collaborations
+🔧 Real-Time Motor Misalignment & Bearing Condition Monitoring System
+💧 Automatic Smart Irrigation IoT System
+⚡ Other electronics, embedded & IoT experiments
 
-📧 varshithreddy.dev@gmail.com
+### Currently learning
+
+* Embedded Systems
+* Git & GitHub
+* PCB Design
+* Communication Systems
+* Better C/Python programming
+
+### Looking for
+
+Internships in Embedded Systems, IoT, Electronics, PCB Design, and related ECE roles.
+
+📍 Hyderabad, India
+📧 [varshithreddy.dev@gmail.com](mailto:varshithreddy.dev@gmail.com)
